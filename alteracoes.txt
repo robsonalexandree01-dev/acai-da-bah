@@ -1,4 +1,1 @@
-Atualização: som de novo pedido, controle de disponibilidade dos acompanhamentos, Creme de cookies R$4, Creme de avelã grátis e Uva removida.
-Correção adicional: permissões da tabela de disponibilidade e recarga do cache do PostgREST.
-
-- Ao confirmar um pedido, abre o WhatsApp da loja com a mensagem preenchida: itens, acompanhamentos, cliente, endereço/retirada, pagamento, subtotal, taxa e total. O cliente precisa tocar em Enviar no WhatsApp.
+Atualização: Açaí 300 ml R$16, Açaí 500 ml R$24, Açaí 700 ml R$29; Uva verde adicionada como acompanhamento pago por R$4. Mantidas as funções de loja aberta/fechada, disponibilidade, som, pedidos por WhatsApp e acompanhamento por link público.

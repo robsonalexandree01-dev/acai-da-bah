@@ -77,9 +77,9 @@ const SUPABASE_KEY="sb_publishable_cSlJVWCqjUHlzYCN5pgezQ_rxKYyeEB";
 const supabaseClient=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 let storeOpen=true;
 const products=[
- {id:1,name:"Açaí 330 ml",price:16,emoji:"",desc:"Tamanho ideal para matar a vontade."},
- {id:2,name:"Açaí 500 ml",price:22,emoji:"",desc:"O queridinho para caprichar nos acompanhamentos."},
- {id:3,name:"Açaí 770 ml",price:26,emoji:"",desc:"Para quem quer um açaí bem servido."},
+ {id:1,name:"Açaí 300 ml",price:16,emoji:"",desc:"Tamanho ideal para matar a vontade."},
+ {id:2,name:"Açaí 500 ml",price:24,emoji:"",desc:"O queridinho para caprichar nos acompanhamentos."},
+ {id:3,name:"Açaí 700 ml",price:29,emoji:"",desc:"Para quem quer um açaí bem servido."},
 ];
 const extras=[
  {id:101,name:"Leite em pó",price:0},{id:102,name:"Leite condensado",price:0},
@@ -153,12 +153,12 @@ async function showCustomize(p){
   {id:105,name:"Creme de Ninho",price:0},{id:106,name:"Ovomaltine",price:0},
   {id:107,name:"Paçoca",price:0},{id:108,name:"Granola",price:0},{id:109,name:"Banana",price:0},
   {id:115,name:"Creme de avelã",price:0},
-  {id:110,name:"Morango",price:4},{id:111,name:"Uva",price:4},{id:112,name:"Creme de morango",price:4},
+  {id:110,name:"Morango",price:4},{id:117,name:"Uva verde",price:4},{id:112,name:"Creme de morango",price:4},
   {id:116,name:"Creme de cookies",price:4},
-  {id:113,name:"Nutella",price:(p.name.includes("330")?6:p.name.includes("500")?8:10)},
+  {id:113,name:"Nutella",price:(p.name.includes("300")?6:p.name.includes("500")?8:10)},
   {id:114,name:"Creme de Chocolate Branco",price:4}
  ];
- const paid=all.filter(x=>x.name!=="Uva");
+ const paid=all;
  document.getElementById('modal').classList.add('open');
  document.getElementById('cartLines').innerHTML=`
  <div class="customize">

@@ -74,3 +74,11 @@ create policy "autenticado pode alterar status da loja" on public.store_status f
 grant select on public.store_status to anon, authenticated;
 grant update on public.store_status to authenticated;
 notify pgrst, 'reload schema';
+
+
+-- Adiciona Uva verde como acompanhamento pago e controlável no painel
+insert into public.acompanhamentos_disponibilidade (nome, disponivel)
+values ('Uva verde', true)
+on conflict (nome) do nothing;
+
+notify pgrst, 'reload schema';
